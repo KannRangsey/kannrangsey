@@ -1,0 +1,167 @@
+body {
+    background-color: #F6F6F6;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 0 20px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.menu {
+    display: flex;
+    background-color: white;
+    box-shadow: 0px 0px 5px 0px black;
+    height: 90px;
+    margin-top: 10px;
+    width: 90%;
+    align-items: center;
+    margin-left: 60px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    padding: 5px;
+}
+
+.menu-list {
+    display: flex;
+    padding: 10px;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.menu-list a {
+    text-decoration: none;
+    color: rgb(10, 134, 179);
+}
+.menu-list a i{
+    padding: 5px;
+}
+input {
+    border: 1px solid gray;
+    padding: 7px;
+    border-radius: 5px;
+    margin-right: 5px;
+    width: 15rem;
+}
+.menu-list li a:hover {
+    background-color:orange;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+/* banner */
+.baner img{
+    width: 90%;
+    margin-left: 3.8rem;
+    margin-top: 10px;
+}
+/* category */
+.category{
+    display:flex;
+    margin-left: 3.3rem;
+    margin-top: 5px;
+    gap: 10px;
+}
+.category .card{
+    background-color: white;
+    box-shadow: 0px 0px 5px 0px black;
+    width:180px;
+    border-radius: 5px;
+    align-items: center;
+    padding: 5px;
+    
+}
+.category .card img{
+    width: 170px;
+    height: 150px;
+    border-radius: 5px;
+}
+.category .card p{
+    text-align: center;
+}
+.category .card:hover{
+    border: 2px solid blue;
+    cursor: pointer;
+}
+/* line */
+.line{
+    margin-left: 3.3rem;
+}
+.line h3{
+    color: blue;
+}
+.line hr{
+  color: orange;
+}
+/* product */
+.product {
+    display: flex;
+     margin-left: 3.3rem;
+}
+.product .card{
+    background-color: white;
+    box-shadow: 0px 0px 5px 0px black;
+    width: 265px;
+    border-radius: 5px;
+    align-items: center;
+    padding:2px;
+    margin-top: 5px;
+    margin: 5px;
+   
+}
+.product .card img{
+    width: 190px;
+    border-radius: 5px;
+    margin-left: 30px;
+}
+.product .card h1{
+    text-align: center;
+    color: blue;
+}
+.product .card p{
+    text-align: center;
+    color: red;
+}
+.product .card h4{
+    padding: 5px;
+    text-align: justify;
+    font-size: 15px;
+    color: gray;
+}
+.product .card .li i{
+   margin-left: 10px;
+   color: gold;
+}
+button{
+    padding: 5px;
+    color: white;
+    background-color: orange;
+    border-radius: 10px;
+    border: none;
+    margin-left: 50px;
+    margin-top: 5px;
+}
+/* map */
+.map{
+    margin-left: 3.3rem;
+}
+.map h1{
+    text-align: center;
+}
